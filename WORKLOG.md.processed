@@ -1,16 +1,16 @@
-# WORKLOG — Phase 1/3 of issue #12
+# Phase 2/3 worklog
 
 ## Done
-- Appended the line `new line A` to `README.md` immediately after the `# test-repo` heading, with no blank line between them and a trailing newline at end of file, exactly as the plan specifies.
-- Committed the change as a single commit (`Append 'new line A' to README`) on branch `pipe/12/p1-append-new-line-a-to-rea`; the diff vs `main` is exactly one added line in `README.md` and no other files.
-- Submitted the PR with `gt submit --no-interactive`: PR #13 created (draft, per non-interactive mode) — https://app.graphite.com/github/pr/BetweenTwoTests/test-repo/13
-- No tests exist in this repo and none are applicable to a README text change; verified the change by inspecting the file and `git diff main --stat`.
+- Appended the line `new line B` to `README.md` immediately after `new line A`, with no blank lines between and a trailing newline at end of file, exactly as the plan specifies.
+- Committed as a single commit (`Append 'new line B' to README`) on branch `pipe/12/p2-append-new-line-b-to-rea`; the diff vs phase 1's branch is exactly one added line in `README.md` and no other files.
+- Submitted the PR with `gt submit --no-interactive`: PR #14 created (draft, per non-interactive mode) — https://app.graphite.com/github/pr/BetweenTwoTests/test-repo/14
+- No tests exist in this repo and none are applicable to a README text change; verified the change by inspecting the file and the git diff.
 
 ## Deviations from spec
 None.
 
 ## Surprises / new findings
-- `gt submit --no-interactive` creates the PR in draft mode; someone (or a later pipeline step) may need to mark PR #13 ready for review before merge.
+None. (As phase 1 already noted, `gt submit --no-interactive` creates PRs in draft mode, so PR #14 is a draft like PR #13.)
 
 ## Follow-ups
 None.
